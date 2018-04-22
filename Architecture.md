@@ -6,7 +6,24 @@ The project is divided in three individual parts.
 
 The front-end-components can communicate via a REST-interface with the  back-end.
 ```
-
++-----------+           |                               
+|           |           | Server-Logic                   Server-Persistance
+| User-App  |           |                              
+|           |           | +-----------------+             ########
++-----+-----+           | |                 |            #        #
+      ^                 | | User-Management |           #          #
+      |         REST    | |                 |           |#        #|
+      +---------------->+ +-----------------+           | ######## |
+                        |                       <->     |          |
++-----------+           | +-----------------+           | Database |
+|           |           | |                 |           |          |
+| Admin-App |           | | Chat-Management |           #          #
+|           |           | |                 |            #        #
++-----+-----+           | +-----------------+             ########
+      ^                 |                           
+      |         REST    |
+      +---------------->+
+                        |
 ```
 
 ## Back-End
