@@ -32,7 +32,7 @@ The back-end is responsible for the user-management, chat functionality and the 
 
 ### Persistence
 For the persistence we use an relative database. At first we use an simple in memory database (HSQL DB via Hibernate).
-For the production version we will substitute HSQL with PostgresDB.
+For the production version we will substitute HSQL with PostgreSQL.
 
 ## Front-End
 We will develop the front-ends in ReactNative (0.55) to maximize code-reuse over different architectures (Android, iOS, Web). 
