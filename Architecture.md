@@ -4,7 +4,7 @@ The project is divided in three individual parts.
 * User-Front-End
 * Admin-Front-End
 
-The front-end-components can communicate via a REST-interface with the  back-end.
+The front-end-components can communicate via a REST-interface with the back-end.
 ```
 +-----------+           |                               
 |           |           | Server-Logic                   Server-Persistance
@@ -31,8 +31,7 @@ The back-end is programmed in Java (Version 8).
 The back-end is responsible for the user-management, chat functionality and the persistence of all data.
 
 ### Persistence
-For the persistence we use an relative database. At first we use an simple in memory database (HSQL DB via Hibernate).
-For the production version we will substitute HSQL with PostgreSQL.
+For the persistence we use the relational database management system PostgreSQL.
 
 ## Front-End
 We will develop the front-ends in ReactNative (0.55) to maximize code-reuse over different architectures (Android, iOS, Web). 
@@ -55,11 +54,4 @@ The **persistence-layer** will not support any persistence on the phone itself, 
 The admin-app will be similar to the user-app to guarantee a high code-reuse.
 
 ## Interface
-The communication between front and back-end will use a REST-interface.
-The back-end supports multiple apis:
-* /chat/… 
-handles all chat-related issues
-(such as: send/receive messages, assign new task to users)
-* /user/… 
-handles all user-related issues
-(such as: authorization, change password)
+The communication between front and back-end will use a REST-interface. These APIs are described in webservice/webservice-api.txt.
