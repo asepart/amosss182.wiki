@@ -33,6 +33,10 @@ The back-end is responsible for the user-management, chat functionality and the 
 ### Persistence
 For the persistence we use the relational database management system PostgreSQL.
 
+### File Storage
+
+To store file attachments of tickets and messages, we use Minio, an S3-compatible open source file storage server.
+
 ## Front-End
 We will develop the front-ends in ReactNative (0.55) to maximize code-reuse over different architectures (Android, iOS, Web). 
 Both, the User- and the Admin-App, will use the back-end's REST-interface to exchange any data. 
