@@ -33,4 +33,4 @@
 ### `401 UNAUTHORIZED`
 Authorization fails.
 ### `403 FORBIDDEN`
-The current account is not an `Admin`-account
+The permissions are not sufficient.
