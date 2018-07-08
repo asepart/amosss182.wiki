@@ -18,17 +18,17 @@ The REST-API uses Http-Basic-Auth.
 * [List projects](List-Projects) : `GET /projects`
 * [Read project](Read-Project) : `GET /projects/:name`
 * [Create or edit project](Edit-Project) : `POST /projects`
-* [Delete project](Delete-Project) : `DELETE /projects/:name`
-* [List users of project](List-Users-of-Project) : `GET /projects/{key}/users`
-* [Delete users form project](Delete-Users-form-Project) : `DELETE /projects/:key/users/:name`
+* [Delete project](Delete-Project) : `DELETE /projects/:key`
+* [List users of project](List-Users-of-Project) : `GET /projects/:key/users`
+* [Delete users form project](Delete-Users-from-Project) : `DELETE /projects/:key/users/:name`
 * [Join project](Join-Project) : `POST /join`
 * [Get name of project](Get-Name-of-Project) : `GET /join?key=:key`
 * [Leave project](Leave-Project) : `POST /leave`
+* [List tickets of projects](List-Tickets-of-Project): `GET /projects/:key/tickets`
 ## Tickets
-* [List tickets](List-Tickets) : `GET /tickets`
-* [Read ticket](Read-Ticket) : `GET /tickets/:name`
+* [Read ticket](Read-Ticket) : `GET /tickets/:id`
 * [Create or edit ticket](Edit-Ticket) : `POST /tickets`
-* [Delete ticket](Delete-Ticket) : `DELETE /tickets/:name`
+* [Delete ticket](Delete-Ticket) : `DELETE /tickets/:id`
 * [Accept ticket](Accept-Ticket) : `POST /tickets/:id/accept`
 * [Get observations](Get-Observations) : `GET /tickets/:id/observations`
 * [Submit observations](Submit-Observations) : `POST /tickets/:id/observations`
