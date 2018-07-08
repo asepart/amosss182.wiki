@@ -22,6 +22,8 @@
 }]
 ```
 
+Timestamp is given in milliseconds since January 1, 1970, 00:00:00 UTC.
+
 ## Error Response
 ### `401 UNAUTHORIZED`
 Authorization fails.
