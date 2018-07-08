@@ -20,7 +20,7 @@ The REST-API uses HTTP Basic Auth.
 * [Create or edit project](Edit-Project) : `POST /projects`
 * [Delete project](Delete-Project) : `DELETE /projects/:key`
 * [List users of project](List-Users-of-Project) : `GET /projects/:key/users`
-* [Delete users form project](Delete-Users-from-Project) : `DELETE /projects/:key/users/:name`
+* [Delete users from project](Delete-Users-from-Project) : `DELETE /projects/:key/users/:name`
 * [Join project](Join-Project) : `POST /join`
 * [Get name of project](Get-Name-of-Project) : `GET /join?key=:key`
 * [Leave project](Leave-Project) : `POST /leave`
