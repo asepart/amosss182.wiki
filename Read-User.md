@@ -6,8 +6,6 @@
 
 **Auth required** : YES
 
-```
-
 ## Success Response
 ### `200 OK`
 
