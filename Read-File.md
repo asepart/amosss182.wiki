@@ -1,4 +1,4 @@
-# Upload file
+# Download file
 
 **URL** : `/files/:id?thumbnail=true|false`
 
