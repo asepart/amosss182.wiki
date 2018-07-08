@@ -18,6 +18,7 @@
   "loginName": "admin"
 }
 ```
+Admins can only read their own projects.
 
 ## Error Response
 ### `401 UNAUTHORIZED`
