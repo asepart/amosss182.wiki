@@ -20,8 +20,6 @@
 ```
 
 ## Error Response
-
-## Error Response
 ### `401 UNAUTHORIZED`
 Authorization fails.
 ### `403 FORBIDDEN`
