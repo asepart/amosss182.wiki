@@ -31,7 +31,7 @@ The REST-API uses HTTP Basic Auth.
 * [Delete ticket](Delete-Ticket) : `DELETE /tickets/:id`
 * [Accept ticket](Accept-Ticket) : `POST /tickets/:id/accept`
 * [Get observations](Get-Observations) : `GET /tickets/:id/observations`
-* [Submit observations](Submit-Observations) : `POST /tickets/:id/observations`
+* [Submit observation](Submit-Observation) : `POST /tickets/:id/observations`
 ### Ticket-Attachment
 * [List ticket-attachment](List-Ticket-Attachments) : `GET /tickets/:id/attachments/`
 * [Add ticket-attachment](Edit-Ticket-Attachment) : `POST /tickets/:id/attachments/`
