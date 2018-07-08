@@ -12,6 +12,7 @@
 {
   "firstName": "Default",
   "lastName": "User",
+  "password": "123password",
   "phoneNumber": "+4917123456",
   "loginName": "user"
 }
