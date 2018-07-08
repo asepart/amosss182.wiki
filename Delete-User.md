@@ -4,7 +4,7 @@
 
 **Method** : `DELETE`
 
-**Auth required** : YES
+**Auth required** : YES (Admin)
 
 ## Success Response
 ### `204 NO CONTENT`
