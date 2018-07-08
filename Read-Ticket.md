@@ -24,7 +24,6 @@
 }
 ```
 
-
 ## Error Response
 ### `401 UNAUTHORIZED`
 Authorization fails.
