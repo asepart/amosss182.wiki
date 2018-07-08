@@ -24,6 +24,6 @@
 ### `401 UNAUTHORIZED`
 Authorization fails.
 ### `403 FORBIDDEN`
-The current account is not an `Admin`-account
+The permissions are not sufficient..
 ### `404 NOT FOUND`
 The given user does not exist.
