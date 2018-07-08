@@ -23,8 +23,7 @@
 ```
 
 ## Success Response
-
-**Code** : `200 OK`
+### `200 OK`
 
 **Content example**
 
