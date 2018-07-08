@@ -41,5 +41,5 @@ The REST-API uses HTTP Basic Auth.
 * [Send a message](Send-Message) : `POST /messages/:ticket?attachment=:attachment`
 ## Files
 * [Read file](Read-File) : `GET /files/:id`
-* [Create file](Edit-File) : `POST /files/:ticket`
+* [Create file](Upload-File) : `POST /files/:ticket`
 * [Delete file](Delete-File) : `DELETE /files/:id`
