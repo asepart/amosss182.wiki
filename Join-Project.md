@@ -10,7 +10,7 @@
 
 `pizza`
 
-Supply the project entry key as an ASCII string in the msessage body.
+Supply the project entry key as an ASCII string in the message body.
 
 ## Success Response
 ### `204 NO CONTENT`
