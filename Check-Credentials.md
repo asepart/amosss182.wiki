@@ -1,7 +1,5 @@
 # Check Credentials
 
-Used to collect a Token for a registered User.
-
 **URL** : `/login`
 
 **Method** : `GET`
