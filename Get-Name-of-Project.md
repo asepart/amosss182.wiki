@@ -8,7 +8,7 @@
 
 ## Success Response
 ### `200 OK`
-
+**Content example**
 `Pizza Project`
 
 ## Error Response
