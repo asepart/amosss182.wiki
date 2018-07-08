@@ -4,7 +4,7 @@
 
 **Method** : `POST`
 
-**Auth required** : YES (Admin, User)
+**Auth required** : YES (Admin)
 
 **Data example**
 
