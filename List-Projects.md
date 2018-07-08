@@ -13,7 +13,7 @@
 
 ```json
 {
-    "entryKey": "pizza"
+    "entryKey": "pizza",
     "name": "Pizza Project",
     "owner": "admin
 }
