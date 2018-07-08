@@ -10,7 +10,7 @@
 
 ```json
 {
-    "id": "1", // omit to create new ticket
+    "id": "1",
     "name": "Developers are hungry",
     "summary": "There is an insufficient amount of pizza available.",
     "description": "A developer is a tool which converts pizza into code.",
@@ -20,6 +20,7 @@
     "projectKey": "pizza"
 }
 ```
+Omit id attribute to create a new ticket.
 
 ## Success Response
 ### `204 NO CONTENT`
