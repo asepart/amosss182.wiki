@@ -1,4 +1,4 @@
-# 
+# Create or edit user
 
 **URL** : `/users`
 
