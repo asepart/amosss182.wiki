@@ -1,7 +1,7 @@
 # REST API Documentation
 
 ## Authentication
-The REST-API uses Http-Basic-Auth.
+The REST-API uses HTTP Basic Auth.
 * [Check Credentials](Check-Credentials) : `GET /login`
 ## Account-management 
 ### User
