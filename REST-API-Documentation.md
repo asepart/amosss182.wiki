@@ -38,7 +38,6 @@ The REST-API uses HTTP Basic Auth.
 * [Delete ticket-attachment](Delete-Ticket-Attachment) : `DELETE /tickets/:id/attachments/:name`
 ## Messages
 * [Get messages](Get-Messages) : `GET /messages/:ticket?limit=:limit`
-* [Wait for new message](Wait-for-new-Message) : `/listen/:ticket?since=:since`
 * [Send a message](Send-Message) : `POST /messages/:ticket?attachment=:attachment`
 ## Files
 * [Read file](Read-File) : `GET /files/:id`
