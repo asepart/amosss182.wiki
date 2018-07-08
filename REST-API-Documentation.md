@@ -17,7 +17,7 @@ The REST-API uses Http-Basic-Auth.
 ## Projects
 * [List projects](List-Projects) : `GET /projects`
 * [Read project](Read-Project) : `GET /projects/:name`
-* [Create or project admin](Edit-Project) : `POST /projects`
+* [Create or edit project](Edit-Project) : `POST /projects`
 * [Delete project](Delete-Project) : `DELETE /projects/:name`
 * [List users of project](List-Users-of-Project) : `GET /projects/{key}/users`
 * [Delete users form project](Delete-Users-form-Project) : `DELETE /projects/:key/users/:name`
