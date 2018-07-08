@@ -1,4 +1,4 @@
-# 
+# Read User
 
 **URL** : `/users/:name`
 
