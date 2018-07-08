@@ -1,4 +1,4 @@
-# Read project
+# Read Project
 
 **URL** : `/projects/:key`
 
