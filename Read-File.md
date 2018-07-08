@@ -19,6 +19,6 @@ Authorization fails.
 ### `403 FORBIDDEN`
 The permissions are not sufficient.
 ### `404 NOT FOUND`
-The ticket does not exist.
+File does not exist.
 ### `501 NOT IMPLEMENTED`
 The backend has no file storage configured.
