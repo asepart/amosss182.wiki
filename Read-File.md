@@ -6,6 +6,8 @@
 
 **Auth required** : NO
 
+Set thumbnail=true to get a thumbnail of the file.
+
 ## Success Response
 ### `307 TEMPORARY REDIRECT`
 
