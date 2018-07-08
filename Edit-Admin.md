@@ -1,4 +1,4 @@
-# Edit Admin 
+# Create or edit Admin 
 
 **URL** : `/admins`
 
@@ -17,7 +17,7 @@
 }
 ```
 
-When editing an existing admin, the password field can be omitted.
+When editing an existing admin, the password field can be omitted. Admins can only edit themselves.
 
 ## Success Response
 ### `204 NO CONTENT`
