@@ -4,7 +4,7 @@
 
 **Method** : `POST`
 
-**Auth required** : YES
+**Auth required** : YES (Admin, User)
 
 **Data example**
 
@@ -18,7 +18,7 @@
 }
 ```
 
-When editing an existing user, the password field can be omitted.
+When editing an existing user, the password field can be omitted. Admins can edit all users, Users can only edit themselves.
 
 ## Success Response
 ### `204 NO CONTENT`
