@@ -16,8 +16,8 @@
     "id": "1",
     "sender": "admin",
     "timestamp": "1531082087",
-    "content": "Hello, everyone!"
-    "attachment": "42"
+    "content": "Hello, everyone!",
+    "attachment": "42",
     "originalName": "image.jpg"
 }]
 ```
