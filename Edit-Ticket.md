@@ -10,7 +10,6 @@
 
 ```json
 {
-{
     "id": "1", // omit to create new ticket
     "name": "Developers are hungry",
     "summary": "There is an insufficient amount of pizza available.",
@@ -19,7 +18,6 @@
     "status": "open",
     "requiredObservations": "8",
     "projectKey": "pizza"
-}
 }
 ```
 
