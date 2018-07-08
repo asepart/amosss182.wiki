@@ -4,7 +4,7 @@
 
 **Method** : `GET`
 
-**Auth required** : NO
+**Auth required** : YES (Admin, User)
 
 ## Success Response
 
