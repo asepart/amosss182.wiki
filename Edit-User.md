@@ -18,6 +18,8 @@
 }
 ```
 
+When editing an existing user, the password field can be omitted.
+
 ## Success Response
 ### `204 NO CONTENT`
 
