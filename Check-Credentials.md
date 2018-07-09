@@ -1,6 +1,6 @@
 # Check Credentials
 
-**URL** : `/login`
+**URL** : `/login/admin` or `/login/user` (depends on account type)
 
 **Method** : `GET`
 
