@@ -15,3 +15,7 @@
 **Condition** : Invalid credentials
 
 **Code** : `401 UNAUTHORIZED`
+
+**Condition** : User account is used for admin login or vice-versa.
+
+**Code** : `403 FORBIDDEN`
