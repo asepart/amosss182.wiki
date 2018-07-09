@@ -8,6 +8,8 @@
 
 Set thumbnail=true to get a thumbnail of the file.
 
+**Warning**: This method works without client authentication. An attacker could download files by just guessing file ids. This must be changed for production use, unfortunately using HTTP Basic Auth for file download does not work yet in the web/mobile clients, so auth has been disabled for demo purposes.
+
 ## Success Response
 ### `307 TEMPORARY REDIRECT`
 
