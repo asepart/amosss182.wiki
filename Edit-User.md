@@ -33,4 +33,4 @@ The permissions are not sufficient.
 ### `404 NOT FOUND`
 The given user does not exist.
 ### `409 CONFLICT`
-Admin with same name exists.
+User with same name exists.
