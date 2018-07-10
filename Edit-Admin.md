@@ -24,7 +24,7 @@ When editing an existing admin, the password field can be omitted. Admins can on
 
 ## Error Response
 ### `400 BAD REQUEST`
-Password for new user is missing.
+Password for new admin is missing.
 ### `401 UNAUTHORIZED`
 Authorization fails.
 ### `403 FORBIDDEN`
@@ -32,4 +32,4 @@ The permissions are not sufficient.
 ### `404 NOT FOUND`
 The given admin does not exist.
 ### `409 CONFLICT`
-User with same name exists.
+Admin with same name exists.
