@@ -10,7 +10,7 @@
 
 `42`
 
-Supply the attachment id (received as response from file upload9 as an ASCII string in the message body.
+Provide the attachment id (received as response from file upload9 as an ASCII string in the message body.
 
 ## Success Response
 ### `204 NO CONTENT`
