@@ -33,4 +33,4 @@ Authorization fails.
 ### `403 FORBIDDEN`
 The permissions are not sufficient.
 ### `404 NOT FOUND`
-When trying to edit an non-existing ticket.
+When trying to edit a non-existing ticket.
