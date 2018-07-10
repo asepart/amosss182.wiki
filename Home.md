@@ -9,4 +9,4 @@ Running complex projects successfully that are distributed in various locations 
 Within the AMOS project, a cross-plattform app, available on Andoid and iPhone, was built by the ASEPART Group. The implemented prototype is meant to support test drivers of IAV in the field by coordinating tasks efficiently. Optimal communication is enabled by a chat system that supports taking pictures and videos in a secure way. An external administration web interface provides an efficient task management experience on the desktop PC.
 
 ## Implementation
-Details about our architecture can be found [here](Architecture).
+Details about our architecture can be found [here](Architecture). There are few after-release bugs listed [here](Known-Bugs).
