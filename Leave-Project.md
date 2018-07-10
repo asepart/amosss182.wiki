@@ -15,7 +15,6 @@ Provide the project entry key as an ASCII string in the message body.
 ## Success Response
 ### `204 NO CONTENT`
 
-## Error Response
 
 ## Error Response
 ### `401 UNAUTHORIZED`
