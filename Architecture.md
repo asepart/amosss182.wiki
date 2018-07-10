@@ -58,4 +58,4 @@ The **persistence-layer** does not support any persistence on the phone itself, 
 The admin-app is similar to the user-app to guarantee a high code-reuse.
 
 ## Interface
-The communication between front- and back-end uses a REST-interface. These APIs are described in [REST API Documentation](REST-API-Documentation)
+The communication between front- and back-end uses a REST-interface. These APIs are described in [REST API Documentation](REST-API-Documentation).
